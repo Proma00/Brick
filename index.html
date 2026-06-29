@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BRK — The Element of Substance</title>
+  <meta name="description" content="BRK-01. The world's only precision-engineered architectural luxury brick. Mass: 2.3KG. Volume: 1220cm³. Rated for permanence."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,300&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ───────────────────────────────────────────────
+     LOADING SCREEN
+─────────────────────────────────────────────── -->
+<div id="loading-screen" aria-live="polite" aria-label="Loading BRK experience">
+  <div class="load-inner">
+    <div class="load-wordmark">BRK<span>.</span></div>
+    <div class="load-spec" id="load-spec">INITIALIZING ASSET CACHE</div>
+    <div class="load-track">
+      <div class="load-fill" id="load-fill"></div>
+    </div>
+    <div class="load-pct" id="load-pct">0%</div>
+  </div>
+</div>
+
+<!-- ───────────────────────────────────────────────
+     NAV — Glassmorphic floating capsule
+─────────────────────────────────────────────── -->
+<header id="site-nav" role="banner">
+  <nav class="nav-inner" aria-label="Primary">
+
+    <div class="nav-meta" aria-label="Product specification">
+      <span class="nav-spec-tag" id="nav-spec-tag">BRK-01</span>
+      <span class="nav-spec-dim">2.3KG // 1220cm³</span>
+    </div>
+
+    <div class="nav-logo" aria-label="BRK brand">BRK<span>.</span></div>
+
+    <div class="nav-actions">
+      <a href="#hero-section"   class="nav-link" id="nl-story">FORM</a>
+      <a href="#rain-section"   class="nav-link" id="nl-element">ELEMENT</a>
+      <a href="#game-section"   class="nav-link" id="nl-build">BUILD</a>
+      <a href="#cta-section"    class="nav-cta"  id="nl-acquire">ACQUIRE</a>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <a href="#hero-section"  class="drawer-link" id="dl-story">FORM</a>
+    <a href="#rain-section"  class="drawer-link" id="dl-element">ELEMENT</a>
+    <a href="#game-section"  class="drawer-link" id="dl-build">BUILD</a>
+    <a href="#cta-section"   class="drawer-link" id="dl-acquire">ACQUIRE</a>
+  </div>
+</header>
+
+<!-- ───────────────────────────────────────────────
+     SECTION 1 — HERO
+─────────────────────────────────────────────── -->
+<section id="hero-section" class="seq-section" role="region" aria-label="Hero: brick emerging from suitcase">
+
+  <!-- Drives scroll height for animation -->
+  <div class="seq-scroll-space" id="hero-scroll-space" aria-hidden="true"></div>
+
+  <!-- Sticky viewport -->
+  <div class="seq-sticky" id="hero-sticky">
+
+    <!-- Frame canvas -->
+    <canvas id="hero-canvas" class="seq-canvas" aria-label="Scroll-driven brick emergence animation"></canvas>
+
+    <!-- Technical grid overlay -->
+    <div class="grid-overlay" aria-hidden="true">
+      <div class="grid-col-line left"></div>
+      <div class="grid-col-line right"></div>
+    </div>
+
+    <!-- TOP-LEFT: Technical HUD metadata chip -->
+    <div class="hud-chip hud-tl" id="hero-hud-tl" aria-label="Product specification data">
+      <span class="hud-label">SPECIMEN</span>
+      <span class="hud-value" id="hud-specimen">BRK-01 // SERIES 001</span>
+      <div class="hud-divider" aria-hidden="true"></div>
+      <span class="hud-label">MASS</span>
+      <span class="hud-value">2.3 KG</span>
+      <div class="hud-divider" aria-hidden="true"></div>
+      <span class="hud-label">VOLUME</span>
+      <span class="hud-value">1220 cm³</span>
+    </div>
+
+    <!-- BOTTOM-LEFT: Hero text -->
+    <div class="hero-text-panel" id="hero-text-panel">
+      <p class="hero-eyebrow" id="hero-eyebrow">Architectural Material · 2026</p>
+      <h1 class="hero-heading" id="hero-heading">THE<br/>ELEMENT<br/>OF<br/>SUBSTANCE</h1>
+    </div>
+
+    <!-- RIGHT: Technical card that slides in -->
+    <div class="hero-spec-panel glass-panel" id="hero-spec-panel" aria-label="Technical specifications">
+      <div class="spec-row">
+        <span class="spec-key">DESIGNATION</span>
+        <span class="spec-val">BRK-01</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">MATERIAL</span>
+        <span class="spec-val">Fired Clay / Shale</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">FIRING TEMP</span>
+        <span class="spec-val">1,200 °C</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">COMPRESSIVE</span>
+        <span class="spec-val">50 N/mm²</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">LIFESPAN</span>
+        <span class="spec-val">500 + years</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key">FINISH</span>
+        <span class="spec-val">Raw · Unsanded</span>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-cue" id="scroll-cue" aria-label="Scroll to explore">
+      <div class="scroll-cue-line" aria-hidden="true"></div>
+      <span class="scroll-cue-text">SCROLL</span>
+    </div>
+
+  </div><!-- /hero-sticky -->
+</section>
+
+<!-- ───────────────────────────────────────────────
+     SECTION 2 — RAIN
+─────────────────────────────────────────────── -->
+<section id="rain-section" class="seq-section rain-bg" role="region" aria-label="Rain: brick under extreme weather">
+
+  <div class="seq-scroll-space" id="rain-scroll-space" aria-hidden="true"></div>
+
+  <div class="seq-sticky" id="rain-sticky">
+
+    <!-- Transition fade overlay -->
+    <div class="transition-veil" id="transition-veil" aria-hidden="true"></div>
+
+    <!-- Rain canvas -->
+    <canvas id="rain-canvas" class="seq-canvas" aria-label="Rain sequence animation"></canvas>
+
+    <!-- RIGHT: Glass panel — persists from hero, adjusts blur -->
+    <div class="rain-text-panel glass-panel glass-panel--rain" id="rain-text-panel" aria-label="Rain section data">
+      <div class="rain-eyebrow" id="rain-eyebrow">ENVIRONMENTAL TEST // PROTOCOL R-09</div>
+      <h2 class="rain-heading" id="rain-heading">IMMOVABLE.<br/>ETERNAL.</h2>
+      <p class="rain-body" id="rain-body">
+        Fired beyond threshold.<br/>
+        Pressure-rated to obsolescence.<br/>
+        Rain is a non-variable.
+      </p>
+      <div class="rain-stats" id="rain-stats" role="list">
+        <div class="rain-stat" role="listitem">
+          <span class="rs-value">1200°C</span>
+          <span class="rs-key">FIRING</span>
+        </div>
+        <div class="rs-sep" aria-hidden="true"></div>
+        <div class="rain-stat" role="listitem">
+          <span class="rs-value">500yr</span>
+          <span class="rs-key">LIFESPAN</span>
+        </div>
+        <div class="rs-sep" aria-hidden="true"></div>
+        <div class="rain-stat" role="listitem">
+          <span class="rs-value">50N</span>
+          <span class="rs-key">COMPRESSION</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM-LEFT: Frame counter -->
+    <div class="frame-counter glass-panel glass-panel--sm" id="rain-frame-counter" aria-label="Animation progress">
+      <span class="fc-label">FRAME</span>
+      <span class="fc-value" id="fc-val">001/188</span>
+    </div>
+
+  </div><!-- /rain-sticky -->
+</section>
+
+<!-- ───────────────────────────────────────────────
+     SECTION 3 — GAME "THE FOUNDATION"
+─────────────────────────────────────────────── -->
+<section id="game-section" class="game-section" role="region" aria-label="Interactive: The Foundation stacking installation">
+
+  <div class="game-header-row">
+    <div class="game-section-label">
+      <span class="gs-num">03</span>
+      <span class="gs-name">THE FOUNDATION</span>
+    </div>
+    <p class="game-caption">Test its structural integrity. Build your legacy.</p>
+  </div>
+
+  <div class="game-layout">
+
+    <!-- Game canvas container -->
+    <div class="game-wrap" id="game-wrap"
+         role="application"
+         aria-label="Foundation stacking game. Click or press Space to drop bricks.">
+
+      <canvas id="game-canvas" class="game-canvas" tabindex="0"
+              aria-label="Stacking game canvas"></canvas>
+
+      <!-- HUD: score + status -->
+      <div class="game-hud" aria-live="polite">
+        <div class="ghud-left">
+          <span class="ghud-key">STACK</span>
+          <span class="ghud-val" id="game-score">00</span>
+        </div>
+        <div class="ghud-right">
+          <span class="ghud-status" id="game-status">TAP TO INITIALISE</span>
+        </div>
+      </div>
+
+      <!-- Start state -->
+      <div class="game-state-overlay" id="game-start" aria-hidden="false">
+        <div class="gso-inner">
+          <div class="gso-glyph" aria-hidden="true">▪▪<br/>▪▪</div>
+          <p class="gso-title">THE FOUNDATION</p>
+          <p class="gso-sub">CLICK TO INITIALISE</p>
+        </div>
+      </div>
+
+      <!-- Game over state -->
+      <div class="game-state-overlay" id="game-over" aria-hidden="true">
+        <div class="gso-inner">
+          <p class="gso-label">STRUCTURAL FAILURE</p>
+          <p class="gso-score-val" id="game-final-score">00</p>
+          <p class="gso-score-label">UNITS PLACED</p>
+          <button class="gso-restart" id="game-restart" aria-label="Restart game">REINITIALISE</button>
+        </div>
+      </div>
+
+      <!-- Perfect flash -->
+      <div class="perfect-veil" id="perfect-veil" aria-hidden="true"></div>
+
+    </div>
+
+    <!-- Side info panel -->
+    <div class="game-info-panel glass-panel" aria-label="Game information">
+      <div class="gip-row"><span class="gip-key">OBJECT</span><span class="gip-val">BRK-01</span></div>
+      <div class="gip-row"><span class="gip-key">PROTOCOL</span><span class="gip-val">STACK</span></div>
+      <div class="gip-row"><span class="gip-key">TOLERANCE</span><span class="gip-val">±4px</span></div>
+      <div class="gip-row"><span class="gip-key">PERFECT</span><span class="gip-val" id="gip-perfect">0</span></div>
+      <div class="gip-row"><span class="gip-key">BEST</span><span class="gip-val" id="gip-best">0</span></div>
+      <div class="gip-divider" aria-hidden="true"></div>
+      <p class="gip-note">PRESS SPACE<br/>OR CLICK<br/>TO DROP</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ───────────────────────────────────────────────
+     SECTION 4 — CTA + FOOTER
+─────────────────────────────────────────────── -->
+<section id="cta-section" class="cta-section" role="region" aria-label="Acquire BRK">
+
+  <!-- Blueprint rule -->
+  <div class="bp-rule" aria-hidden="true">
+    <span class="bp-label">SECTION 04 // ACQUISITION</span>
+  </div>
+
+  <div class="cta-grid">
+
+    <div class="cta-left">
+      <p class="cta-eyebrow">LIMITED ARCHITECTURAL BATCH · 2026</p>
+      <h2 class="cta-heading">BRK<span>.</span></h2>
+      <p class="cta-sub">
+        Not a commodity. Not a commodity.<br/>
+        A decision made once, that lasts forever.
+      </p>
+    </div>
+
+    <div class="cta-right">
+      <div class="cta-price-block glass-panel" aria-label="Pricing">
+        <span class="price-from">FROM</span>
+        <span class="price-amt">$2,400</span>
+        <span class="price-unit">/ UNIT</span>
+      </div>
+
+      <div class="cta-btn-group">
+        <a href="#" class="btn-glass btn-primary" id="btn-acquire" role="button">ACQUIRE NOW</a>
+        <a href="#" class="btn-glass btn-secondary" id="btn-spec" role="button">REQUEST SPEC SHEET</a>
+      </div>
+
+      <p class="cta-footnote">14-week lead time · Worldwide freight · Bespoke configurations</p>
+    </div>
+
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-row">
+      <span class="footer-mark">BRK.</span>
+      <span class="footer-tagline">The Element of Substance</span>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#" class="footer-link" id="fl-studio">STUDIO</a>
+        <a href="#" class="footer-link" id="fl-contact">CONTACT</a>
+        <a href="#" class="footer-link" id="fl-legal">LEGAL</a>
+      </nav>
+    </div>
+    <div class="footer-copy">© 2026 BRK Architectural Materials. All rights reserved.</div>
+  </footer>
+
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

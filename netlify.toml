@@ -1,0 +1,22 @@
+# Netlify configuration for Project BRK (The Luxury Brick)
+
+[build]
+  # Publish the current directory as static web output
+  publish = "."
+
+# Performance optimization: cache static assets for maximum speed
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
