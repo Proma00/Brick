@@ -575,6 +575,7 @@ function initGame() {
     if (startOverlay) startOverlay.setAttribute('aria-hidden', 'true');
     if (overOverlay) overOverlay.setAttribute('aria-hidden', 'true');
     spawnMoving();
+    canvas.focus(); // Focus canvas for keyboard controls
   }
 
   // Draw 3D Shaded Brick Block with premium gradients and sheen
@@ -698,6 +699,11 @@ function initGame() {
     } else if (phase === 'playing') {
       drop();
     }
+  });
+
+  startOverlay?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    start();
   });
 
   canvas.addEventListener('keydown', (e) => {
